@@ -1,0 +1,27 @@
+# --- Framework API ---
+fastapi==0.110.0
+uvicorn==0.30.0
+python-multipart==0.0.9
+
+# --- Machine Learning ---
+numpy
+pandas==2.2.1
+scikit-learn==1.2.2
+tensorflow==2.18.0  # handles keras and its dependencies
+
+# --- API Calls / Client ---
+httpx==0.27.0
+
+# --- Interface Streamlit ---
+streamlit==1.32.0
+requests==2.31.0
+
+# --- Logging ---
+loguru==0.7.2
+
+# --- Tests ---
+pytest==9.0.1
+anyio==4.3.0
+
+# --- Drawing / plotting (if needed) ---
+matplotlib==3.8.4

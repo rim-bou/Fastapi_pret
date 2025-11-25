@@ -1,0 +1,689 @@
+2025-11-23 20:26:04.700 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 20:26:04.700 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 20:26:05.336 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 20:26:05.428 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 20:26:05.429 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 20:27:27.157 | INFO     | app:root:104 - GET / called
+2025-11-23 20:28:31.031 | INFO     | app:predict:122 - POST /predict called with 1 rows
+2025-11-23 20:28:31.724 | INFO     | app:predict:149 - POST /predict OK, returned 1 predictions
+2025-11-23 20:28:48.390 | INFO     | app:predict:122 - POST /predict called with 1 rows
+2025-11-23 20:28:48.581 | INFO     | app:predict:149 - POST /predict OK, returned 1 predictions
+2025-11-23 21:35:22.607 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:35:22.610 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:35:23.408 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:35:23.644 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:35:23.645 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:35:32.285 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:35:32.285 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:35:32.430 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:35:32.519 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:35:32.520 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:35:49.672 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:35:49.673 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:35:49.816 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:35:49.904 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:35:49.904 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:36:01.248 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:36:01.248 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:36:01.389 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:36:01.478 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:36:01.479 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:36:12.585 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:36:12.587 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:36:12.813 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:36:13.006 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:36:13.008 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:37:24.871 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:37:24.871 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:37:25.013 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:37:25.100 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:37:25.101 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:38:21.921 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:38:21.921 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:38:22.059 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:38:22.154 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:38:22.155 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:39:10.582 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:39:10.584 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:39:10.730 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:39:10.830 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:39:10.831 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:40:57.311 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:40:57.312 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:40:57.462 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:40:57.580 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:40:57.581 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:41:24.114 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:41:24.114 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:41:24.281 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:41:24.386 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:41:24.387 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:42:09.302 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:42:09.302 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:42:09.447 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:42:09.541 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:42:09.541 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 21:42:23.419 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 21:42:23.420 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 21:42:23.561 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 21:42:23.652 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 21:42:23.652 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-23 22:53:35.069 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-23 22:53:35.071 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-23 22:53:35.486 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-23 22:53:35.795 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-23 22:53:35.796 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 11:22:27.148 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': False, 'preprocessor_loaded': False, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 11:22:27.155 | INFO     | app:predict:122 - POST /predict called with 1 rows
+2025-11-24 11:22:27.155 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:22:27.693 | INFO     | app:predict:122 - POST /predict called with 0 rows
+2025-11-24 11:22:27.693 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:22:27.708 | INFO     | app:retrain:157 - POST /retrain called with 2 rows and 2 epochs
+2025-11-24 11:22:27.712 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:29:47.604 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 11:29:47.605 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 11:29:47.788 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-24 11:29:47.949 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-24 11:29:47.949 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 11:31:26.204 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': False, 'preprocessor_loaded': False, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 11:31:26.214 | INFO     | app:predict:122 - POST /predict called with 1 rows
+2025-11-24 11:31:26.214 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:31:26.758 | INFO     | app:predict:122 - POST /predict called with 0 rows
+2025-11-24 11:31:26.759 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:31:26.768 | INFO     | app:retrain:157 - POST /retrain called with 2 rows and 2 epochs
+2025-11-24 11:31:26.770 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:48:40.487 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 11:48:40.488 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 11:48:40.631 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-24 11:48:40.731 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-24 11:48:40.732 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 11:49:44.510 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': True, 'preprocessor_loaded': True, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 11:50:05.841 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': False, 'preprocessor_loaded': False, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 11:50:05.847 | INFO     | app:predict:122 - POST /predict called with 1 rows
+2025-11-24 11:50:05.848 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:50:06.400 | INFO     | app:predict:122 - POST /predict called with 0 rows
+2025-11-24 11:50:06.400 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 11:50:06.410 | INFO     | app:retrain:157 - POST /retrain called with 2 rows and 2 epochs
+2025-11-24 11:50:06.411 | ERROR    | app:check_model_ready:84 - Model or preprocessor not loaded (model: False, preprocessor: False)
+2025-11-24 14:30:58.557 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 14:30:58.559 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 14:30:59.133 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-24 14:30:59.697 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-24 14:30:59.698 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 14:45:41.111 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 14:45:41.111 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 14:45:41.260 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-24 14:45:41.348 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-24 14:45:41.348 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 14:50:32.731 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 14:50:32.737 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 14:50:33.283 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-24 14:50:33.655 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-24 14:50:33.656 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 15:17:29.791 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 15:17:29.791 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 15:17:29.861 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models/preprocessor.pkl
+2025-11-24 15:17:29.870 | ERROR    | app:load_artifacts:75 - Error loading model from models/model_2024_08.pkl
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 7, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x75753676dbc0>
+           └ <Command main>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x757537644e10>
+         │    └ <function Command.invoke at 0x75753676d8a0>
+         └ <Command main>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'port': 8001, 'app': 'app:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_incl...
+           │   │      │    │           └ <click.core.Context object at 0x757537644e10>
+           │   │      │    └ <function main at 0x757536687ec0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x75753676cae0>
+           └ <click.core.Context object at 0x757537644e10>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'port': 8001, 'app': 'app:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_incl...
+           │         └ ()
+           └ <function main at 0x757536687ec0>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/main.py", line 410, in main
+    run(
+    └ <function run at 0x75753674ac00>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/main.py", line 577, in run
+    server.run()
+    │      └ <function Server.run at 0x757536618040>
+    └ <uvicorn.server.Server object at 0x75753675aa10>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/server.py", line 65, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7575366180e0>
+           │       │   └ <uvicorn.server.Server object at 0x75753675aa10>
+           │       └ <function run at 0x7575373a74c0>
+           └ <module 'asyncio' from '/usr/local/lib/python3.11/asyncio/__init__.py'>
+  File "/usr/local/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x757536637d30>
+           │      └ <function Runner.run at 0x7575368efd80>
+           └ <asyncio.runners.Runner object at 0x757536692e90>
+  File "/usr/local/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.11/site-packages/uvicorn/server.py:69> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7575368ed9e0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x757536692e90>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7575368ed940>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7575368ef740>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7575372f19e0>
+    └ <Handle <TaskStepMethWrapper object at 0x75749e239c30>()>
+  File "/usr/local/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x75749e239c30>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x75749e239c30>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x75749e239c30>()>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/lifespan/on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+          │   │      │    │        │    └ <function LifespanOn.send at 0x7575364f5620>
+          │   │      │    │        └ <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>
+          │   │      │    └ <function LifespanOn.receive at 0x7575364f56c0>
+          │   │      └ <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>
+          │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x757536691610>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 70, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+                 │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+                 │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+                 │    └ <fastapi.applications.FastAPI object at 0x75749e6f3dd0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x757536691610>
+  File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+                           │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+                           └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+  File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │                │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │                └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x75749e710e50>
+          └ <fastapi.applications.FastAPI object at 0x75749e6f3dd0>
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x75749f5a6610>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x75749e710e50>
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 48, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <fastapi.routing.APIRouter object at 0x75749f58de90>
+          └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x75749f5a6610>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 758, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │                │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │                └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x75749f58de90>>
+          └ <fastapi.routing.APIRouter object at 0x75749f58de90>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 767, in app
+    await self.lifespan(scope, receive, send)
+          │    │        │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │        │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x757536690a50>>
+          │    │        └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <function Router.lifespan at 0x757509bfd620>
+          └ <fastapi.routing.APIRouter object at 0x75749f58de90>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 734, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               │    │                └ <fastapi.applications.FastAPI object at 0x75749e6f3dd0>
+               │    └ <starlette.routing._DefaultLifespan object at 0x75749e512790>
+               └ <fastapi.routing.APIRouter object at 0x75749f58de90>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 610, in __aenter__
+    await self._router.startup()
+          │    │       └ <function Router.startup at 0x757509bfd4e0>
+          │    └ <fastapi.routing.APIRouter object at 0x75749f58de90>
+          └ <starlette.routing._DefaultLifespan object at 0x75749e512790>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 713, in startup
+    handler()
+    └ <function startup_event at 0x75749e24a2a0>
+
+  File "/app/app.py", line 98, in startup_event
+    load_artifacts()
+    └ <function load_artifacts at 0x75749e24a0c0>
+
+> File "/app/app.py", line 72, in load_artifacts
+    model = joblib.load(MODEL_PATH)
+            │      │    └ 'models/model_2024_08.pkl'
+            │      └ <function load at 0x7575179dd120>
+            └ <module 'joblib' from '/usr/local/lib/python3.11/site-packages/joblib/__init__.py'>
+
+  File "/usr/local/lib/python3.11/site-packages/joblib/numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          └ <function _unpickle at 0x7575179dcfe0>
+  File "/usr/local/lib/python3.11/site-packages/joblib/numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          │         └ <function _Unpickler.load at 0x7575369afe20>
+          └ <joblib.numpy_pickle.NumpyUnpickler object at 0x75749e322b90>
+  File "/usr/local/lib/python3.11/pickle.py", line 1213, in load
+    dispatch[key[0]](self)
+    │        │       └ <joblib.numpy_pickle.NumpyUnpickler object at 0x75749e322b90>
+    │        └ b'\x93'
+    └ {128: <function _Unpickler.load_proto at 0x7575369b0040>, 149: <function _Unpickler.load_frame at 0x7575369b0180>, 80: <funct...
+  File "/usr/local/lib/python3.11/pickle.py", line 1538, in load_stack_global
+    self.append(self.find_class(module, name))
+    │    │      │    │          │       └ 'deserialize_model_from_bytecode'
+    │    │      │    │          └ 'keras.saving.pickle_utils'
+    │    │      │    └ <function _Unpickler.find_class at 0x7575369b20c0>
+    │    │      └ <joblib.numpy_pickle.NumpyUnpickler object at 0x75749e322b90>
+    │    └ <built-in method append of list object at 0x75749e512900>
+    └ <joblib.numpy_pickle.NumpyUnpickler object at 0x75749e322b90>
+  File "/usr/local/lib/python3.11/pickle.py", line 1580, in find_class
+    __import__(module, level=0)
+               └ 'keras.saving.pickle_utils'
+
+ModuleNotFoundError: No module named 'keras.saving.pickle_utils'
+2025-11-24 15:17:29.893 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 15:54:21.308 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 15:54:21.308 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 15:54:21.375 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models/preprocessor.pkl
+2025-11-24 15:54:21.385 | ERROR    | app:load_artifacts:75 - Error loading model from models/model_2024_08.pkl
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 7, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x7c526a925bc0>
+           └ <Command main>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7c526b808e10>
+         │    └ <function Command.invoke at 0x7c526a9258a0>
+         └ <Command main>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'port': 8001, 'app': 'app:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_incl...
+           │   │      │    │           └ <click.core.Context object at 0x7c526b808e10>
+           │   │      │    └ <function main at 0x7c526a83fec0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7c526a924ae0>
+           └ <click.core.Context object at 0x7c526b808e10>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'port': 8001, 'app': 'app:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_incl...
+           │         └ ()
+           └ <function main at 0x7c526a83fec0>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/main.py", line 410, in main
+    run(
+    └ <function run at 0x7c526a906c00>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/main.py", line 577, in run
+    server.run()
+    │      └ <function Server.run at 0x7c526a7d0040>
+    └ <uvicorn.server.Server object at 0x7c526a916810>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/server.py", line 65, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7c526a7d00e0>
+           │       │   └ <uvicorn.server.Server object at 0x7c526a916810>
+           │       └ <function run at 0x7c526b5634c0>
+           └ <module 'asyncio' from '/usr/local/lib/python3.11/asyncio/__init__.py'>
+  File "/usr/local/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7c526a7ebd30>
+           │      └ <function Runner.run at 0x7c526aaabd80>
+           └ <asyncio.runners.Runner object at 0x7c526a84acd0>
+  File "/usr/local/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.11/site-packages/uvicorn/server.py:69> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7c526aaa99e0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7c526a84acd0>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7c526aaa9940>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7c526aaab740>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7c526b4ad9e0>
+    └ <Handle <TaskStepMethWrapper object at 0x7c51d2dc5a80>()>
+  File "/usr/local/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x7c51d2dc5a80>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x7c51d2dc5a80>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x7c51d2dc5a80>()>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/lifespan/on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+          │   │      │    │        │    └ <function LifespanOn.send at 0x7c526a6ad620>
+          │   │      │    │        └ <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>
+          │   │      │    └ <function LifespanOn.receive at 0x7c526a6ad6c0>
+          │   │      └ <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>
+          │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7c526a848d10>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 70, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+                 │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+                 │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+                 │    └ <fastapi.applications.FastAPI object at 0x7c51d2fbca50>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7c526a848d10>
+  File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+                           │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+                           └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+  File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │                │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │                └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7c51d378a550>
+          └ <fastapi.applications.FastAPI object at 0x7c51d2fbca50>
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7c51d2f63e90>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7c51d378a550>
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 48, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <fastapi.routing.APIRouter object at 0x7c51d2e72190>
+          └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7c51d2f63e90>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 758, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │                │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │                └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7c51d2e72190>>
+          └ <fastapi.routing.APIRouter object at 0x7c51d2e72190>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 767, in app
+    await self.lifespan(scope, receive, send)
+          │    │        │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │        │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7c51d2fbb9d0>>
+          │    │        └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <function Router.lifespan at 0x7c523dd9d620>
+          └ <fastapi.routing.APIRouter object at 0x7c51d2e72190>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 734, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               │    │                └ <fastapi.applications.FastAPI object at 0x7c51d2fbca50>
+               │    └ <starlette.routing._DefaultLifespan object at 0x7c51d2e0ee50>
+               └ <fastapi.routing.APIRouter object at 0x7c51d2e72190>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 610, in __aenter__
+    await self._router.startup()
+          │    │       └ <function Router.startup at 0x7c523dd9d4e0>
+          │    └ <fastapi.routing.APIRouter object at 0x7c51d2e72190>
+          └ <starlette.routing._DefaultLifespan object at 0x7c51d2e0ee50>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 713, in startup
+    handler()
+    └ <function startup_event at 0x7c51d2dd6020>
+
+  File "/app/app.py", line 98, in startup_event
+    load_artifacts()
+    └ <function load_artifacts at 0x7c51d2dd5e40>
+
+> File "/app/app.py", line 72, in load_artifacts
+    model = joblib.load(MODEL_PATH)
+            │      │    └ 'models/model_2024_08.pkl'
+            │      └ <function load at 0x7c524bad9120>
+            └ <module 'joblib' from '/usr/local/lib/python3.11/site-packages/joblib/__init__.py'>
+
+  File "/usr/local/lib/python3.11/site-packages/joblib/numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          └ <function _unpickle at 0x7c524bad8fe0>
+  File "/usr/local/lib/python3.11/site-packages/joblib/numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          │         └ <function _Unpickler.load at 0x7c526ab7be20>
+          └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7c51d2e21b90>
+  File "/usr/local/lib/python3.11/pickle.py", line 1213, in load
+    dispatch[key[0]](self)
+    │        │       └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7c51d2e21b90>
+    │        └ b'\x93'
+    └ {128: <function _Unpickler.load_proto at 0x7c526ab7c040>, 149: <function _Unpickler.load_frame at 0x7c526ab7c180>, 80: <funct...
+  File "/usr/local/lib/python3.11/pickle.py", line 1538, in load_stack_global
+    self.append(self.find_class(module, name))
+    │    │      │    │          │       └ 'deserialize_model_from_bytecode'
+    │    │      │    │          └ 'keras.saving.pickle_utils'
+    │    │      │    └ <function _Unpickler.find_class at 0x7c526ab7e0c0>
+    │    │      └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7c51d2e21b90>
+    │    └ <built-in method append of list object at 0x7c51d2e19fc0>
+    └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7c51d2e21b90>
+  File "/usr/local/lib/python3.11/pickle.py", line 1580, in find_class
+    __import__(module, level=0)
+               └ 'keras.saving.pickle_utils'
+
+ModuleNotFoundError: No module named 'keras.saving.pickle_utils'
+2025-11-24 15:54:21.405 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 16:54:34.527 | INFO     | app:root:104 - GET / called
+2025-11-24 17:01:23.020 | INFO     | app:root:104 - GET / called
+2025-11-24 17:01:33.761 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': True, 'preprocessor_loaded': True, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 17:01:41.690 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': True, 'preprocessor_loaded': True, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 17:12:07.344 | INFO     | app:root:104 - GET / called
+2025-11-24 18:40:42.662 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 18:40:42.663 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 18:40:43.235 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models\preprocessor.pkl
+2025-11-24 18:40:43.386 | INFO     | app:load_artifacts:73 - Model loaded from models\model_2024_08.pkl
+2025-11-24 18:40:43.386 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 18:34:34.245 | INFO     | app:startup_event:97 - FastAPI starting up...
+2025-11-24 18:34:34.246 | INFO     | app:load_artifacts:62 - Loading artifacts: preprocessor and model...
+2025-11-24 18:34:34.330 | INFO     | app:load_artifacts:66 - Preprocessor loaded from models/preprocessor.pkl
+2025-11-24 18:34:34.338 | ERROR    | app:load_artifacts:75 - Error loading model from models/model_2024_08.pkl
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 7, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x7e28ddc11bc0>
+           └ <Command main>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7e28deae8e10>
+         │    └ <function Command.invoke at 0x7e28ddc118a0>
+         └ <Command main>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'port': 8001, 'app': 'app:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_incl...
+           │   │      │    │           └ <click.core.Context object at 0x7e28deae8e10>
+           │   │      │    └ <function main at 0x7e28ddb2bec0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7e28ddc10ae0>
+           └ <click.core.Context object at 0x7e28deae8e10>
+  File "/usr/local/lib/python3.11/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'port': 8001, 'app': 'app:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_incl...
+           │         └ ()
+           └ <function main at 0x7e28ddb2bec0>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/main.py", line 410, in main
+    run(
+    └ <function run at 0x7e28ddbeec00>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/main.py", line 577, in run
+    server.run()
+    │      └ <function Server.run at 0x7e28ddabc040>
+    └ <uvicorn.server.Server object at 0x7e28ddbfea10>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/server.py", line 65, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7e28ddabc0e0>
+           │       │   └ <uvicorn.server.Server object at 0x7e28ddbfea10>
+           │       └ <function run at 0x7e28de84b4c0>
+           └ <module 'asyncio' from '/usr/local/lib/python3.11/asyncio/__init__.py'>
+  File "/usr/local/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7e28ddadbd30>
+           │      └ <function Runner.run at 0x7e28ddd93d80>
+           └ <asyncio.runners.Runner object at 0x7e28ddb36e90>
+  File "/usr/local/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.11/site-packages/uvicorn/server.py:69> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7e28ddd919e0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7e28ddb36e90>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7e28ddd91940>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7e28ddd93740>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7e28de7959e0>
+    └ <Handle <TaskStepMethWrapper object at 0x7e284589dc30>()>
+  File "/usr/local/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x7e284589dc30>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x7e284589dc30>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x7e284589dc30>()>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/lifespan/on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+          │   │      │    │        │    └ <function LifespanOn.send at 0x7e28dd999620>
+          │   │      │    │        └ <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>
+          │   │      │    └ <function LifespanOn.receive at 0x7e28dd9996c0>
+          │   │      └ <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>
+          │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7e28ddb35750>
+  File "/usr/local/lib/python3.11/site-packages/uvicorn/middleware/proxy_headers.py", line 70, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+                 │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+                 │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+                 │    └ <fastapi.applications.FastAPI object at 0x7e2845b87550>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7e28ddb35750>
+  File "/usr/local/lib/python3.11/site-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+                           │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+                           └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+  File "/usr/local/lib/python3.11/site-packages/starlette/applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │                │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │                └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7e2845a8d610>
+          └ <fastapi.applications.FastAPI object at 0x7e2845b87550>
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7e2845944ad0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7e2845a8d610>
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 48, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │   │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │   └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <fastapi.routing.APIRouter object at 0x7e28458bd950>
+          └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7e2845944ad0>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 758, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │                │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │                └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7e28458bd950>>
+          └ <fastapi.routing.APIRouter object at 0x7e28458bd950>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 767, in app
+    await self.lifespan(scope, receive, send)
+          │    │        │      │        └ <bound method LifespanOn.send of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │        │      └ <bound method LifespanOn.receive of <uvicorn.lifespan.on.LifespanOn object at 0x7e28ddb35850>>
+          │    │        └ {'type': 'lifespan', 'asgi': {'version': '3.0', 'spec_version': '2.0'}, 'state': {}, 'app': <fastapi.applications.FastAPI obj...
+          │    └ <function Router.lifespan at 0x7e28b10a5620>
+          └ <fastapi.routing.APIRouter object at 0x7e28458bd950>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 734, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               │    │                └ <fastapi.applications.FastAPI object at 0x7e2845b87550>
+               │    └ <starlette.routing._DefaultLifespan object at 0x7e28458bd990>
+               └ <fastapi.routing.APIRouter object at 0x7e28458bd950>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 610, in __aenter__
+    await self._router.startup()
+          │    │       └ <function Router.startup at 0x7e28b10a54e0>
+          │    └ <fastapi.routing.APIRouter object at 0x7e28458bd950>
+          └ <starlette.routing._DefaultLifespan object at 0x7e28458bd990>
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 713, in startup
+    handler()
+    └ <function startup_event at 0x7e28458b22a0>
+
+  File "/app/app.py", line 98, in startup_event
+    load_artifacts()
+    └ <function load_artifacts at 0x7e28458b20c0>
+
+> File "/app/app.py", line 72, in load_artifacts
+    model = joblib.load(MODEL_PATH)
+            │      │    └ 'models/model_2024_08.pkl'
+            │      └ <function load at 0x7e28beddd120>
+            └ <module 'joblib' from '/usr/local/lib/python3.11/site-packages/joblib/__init__.py'>
+
+  File "/usr/local/lib/python3.11/site-packages/joblib/numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          └ <function _unpickle at 0x7e28beddcfe0>
+  File "/usr/local/lib/python3.11/site-packages/joblib/numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          │         └ <function _Unpickler.load at 0x7e28dde53e20>
+          └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7e28457bcf50>
+  File "/usr/local/lib/python3.11/pickle.py", line 1213, in load
+    dispatch[key[0]](self)
+    │        │       └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7e28457bcf50>
+    │        └ b'\x93'
+    └ {128: <function _Unpickler.load_proto at 0x7e28dde54040>, 149: <function _Unpickler.load_frame at 0x7e28dde54180>, 80: <funct...
+  File "/usr/local/lib/python3.11/pickle.py", line 1538, in load_stack_global
+    self.append(self.find_class(module, name))
+    │    │      │    │          │       └ 'deserialize_model_from_bytecode'
+    │    │      │    │          └ 'keras.saving.pickle_utils'
+    │    │      │    └ <function _Unpickler.find_class at 0x7e28dde560c0>
+    │    │      └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7e28457bcf50>
+    │    └ <built-in method append of list object at 0x7e28458cc240>
+    └ <joblib.numpy_pickle.NumpyUnpickler object at 0x7e28457bcf50>
+  File "/usr/local/lib/python3.11/pickle.py", line 1580, in find_class
+    __import__(module, level=0)
+               └ 'keras.saving.pickle_utils'
+
+ModuleNotFoundError: No module named 'keras.saving.pickle_utils'
+2025-11-24 18:34:34.359 | INFO     | app:startup_event:99 - API ready. Startup complete.
+2025-11-24 19:37:50.011 | INFO     | app:health:116 - GET /health -> {'status': 'ok', 'model_loaded': True, 'preprocessor_loaded': True, 'model_path': 'models\\model_2024_08.pkl'}
+2025-11-24 19:38:02.086 | INFO     | app:root:104 - GET / called
